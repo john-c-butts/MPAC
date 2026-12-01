@@ -1,4 +1,6 @@
-# Analyses for 'Identifying non-coding variant effects at scale via machine learning models of cis-regulatory reporter assays'
+# Analyses for 'Genome-wide cis-regulatory variant effects using reporter assay models'
+
+Former title: Identifying non-coding variant effects at scale via machine learning models of cis-regulatory reporter assays
 
 ## Overview
 The analyses here, were performed to benchmark the use of MPAC (Malinois with Parallel Aggregated Cross-validation) for non-coding variant effect prediction. Full descriptions of each analysis can be found in the README of that directory. There are a number of other repositories associated with the manuscript that we list below.
